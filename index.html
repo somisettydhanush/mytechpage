@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Tech Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Welcome to My Tech Page!</h1>
+    <p class="subtitle">Explore powerful yet simple JavaScript demos below.</p>
+
+    <div class="toggle">
+      <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div class="section">
+      <h2>AI Chatbot Demo</h2>
+      <p>Ask something! Try "hello" or "what is AI?".</p>
+
+      <div id="chat-display"></div>
+
+      <div class="chat-input-area">
+        <input type="text" id="user-chat-input" placeholder="Type your question...">
+        <button onclick="talkToBot()">Send</button>
+      </div>
+    </div>
+
+    <!-- Password Checker -->
+    <div class="section">
+      <h2>Password Strength Checker</h2>
+      <p>Check your password's strength in real-time.</p>
+
+      <input type="text" id="password-field" placeholder="Type your password here">
+      <progress id="strength-bar" value="0" max="100"></progress>
+      <p id="strength-text"></p>
+      <button onclick="checkPassword()" style="margin-top: 12px;">Check Strength</button>
+      <p id="password-result"></p>
+    </div>
+
+    <!-- Sentiment Analyzer -->
+    <div class="section">
+      <h2>Machine Learning Demo: Sentiment Analyzer</h2>
+      <p>Type a sentence and get a quick sentiment prediction.</p>
+
+      <input type="text" id="ml-input" placeholder="Example: 'I love this product!'">
+      <button onclick="analyzeSentiment()" style="margin-top: 12px;">Analyze</button>
+
+      <progress id="ml-bar" value="50" max="100"></progress>
+      <p class="ml-result" id="ml-result"></p>
+    </div>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
